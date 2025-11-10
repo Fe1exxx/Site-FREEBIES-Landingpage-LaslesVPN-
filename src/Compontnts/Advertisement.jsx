@@ -18,8 +18,8 @@ export default function Advertisement() {
                         <div className="task lg:justify-start flex items-center justify-center ">
                             <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24">
                                 <g fill="none">
-                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fill-opacity="0.25" />
-                                    <path stroke="#2FAB73" stroke-linecap="round" stroke-width="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
+                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fillOpacity="0.25" />
+                                    <path stroke="#2FAB73" strokeLinecap="round" strokeWidth="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
                                 </g>
                             </svg>
                             <p className='text-[18px]'>Powerfull online protection.</p>
@@ -27,8 +27,8 @@ export default function Advertisement() {
                         <div className="task lg:justify-start flex items-center justify-center mt-5">
                             <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24">
                                 <g fill="none">
-                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fill-opacity="0.25" />
-                                    <path stroke="#2FAB73" stroke-linecap="round" stroke-width="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
+                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fillOpacity="0.25" />
+                                    <path stroke="#2FAB73" strokeLinecap="round" strokeWidth="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
                                 </g>
                             </svg>
                             <p className='text-[18px]'>Internet without borders.</p>
@@ -36,8 +36,8 @@ export default function Advertisement() {
                         <div className="task lg:justify-start flex items-center justify-center mt-5">
                             <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24">
                                 <g fill="none">
-                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fill-opacity="0.25" />
-                                    <path stroke="#2FAB73" stroke-linecap="round" stroke-width="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
+                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fillOpacity="0.25" />
+                                    <path stroke="#2FAB73" strokeLinecap="round" strokeWidth="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
                                 </g>
                             </svg>
                             <p className='text-[18px]'>Supercharged VPN</p>
@@ -45,8 +45,8 @@ export default function Advertisement() {
                         <div className="task lg:justify-start flex items-center justify-center mt-5">
                             <svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 24 24">
                                 <g fill="none">
-                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fill-opacity="0.25" />
-                                    <path stroke="#2FAB73" stroke-linecap="round" stroke-width="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
+                                    <circle cx="12" cy="12" r="8" fill="#2FAB73" fillOpacity="0.25" />
+                                    <path stroke="#2FAB73" strokeLinecap="round" strokeWidth="1.2" d="m8.5 11l2.293 2.293a1 1 0 0 0 1.414 0L19.5 6" />
                                 </g>
                             </svg>
                             <p className='text-[18px]'>No specific time limits.</p>

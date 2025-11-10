@@ -3,7 +3,9 @@ import MainSection from './Compontnts/MainSection'
 import Advertisement from './Compontnts/Advertisement';
 import Plan from './Compontnts/Plan';
 import Map from './Compontnts/Map';
+import { TestimonialCarousel } from '../src/Compontnts/TestimonialCarousel';
 import { useState } from 'react'
+
 
 export default function App() {
     const [hidden, setHidden] = useState(false); 
@@ -15,6 +17,7 @@ export default function App() {
       <Advertisement />
       <Plan />
       <Map />
+      <TestimonialCarousel />
     </>
   )
 }
