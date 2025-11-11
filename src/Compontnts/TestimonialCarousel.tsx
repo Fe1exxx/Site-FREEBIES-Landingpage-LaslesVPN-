@@ -58,6 +58,22 @@ const testimonials: Testimonial[] = [
     avatarUrl: man2,
     text: 'Perfect for remote work. No lag, no drops — just smooth connection.',
   },
+  {
+    id: '6',
+    name: 'Kim Young Jou',
+    location: 'Seoul, South Korea',
+    rating: 4.5,
+    avatarUrl: man3,
+    text: 'This is very unusual for my business that currently requires a virtual private network that has high security.',
+  },
+  {
+    id: '7',
+    name: 'Anna Müller',
+    location: 'Berlin, Germany',
+    rating: 4,
+    avatarUrl: man2,
+    text: 'Perfect for remote work. No lag, no drops — just smooth connection.',
+  },
 ];
 
 // ——————————————————————————————————————
@@ -91,12 +107,12 @@ export const TestimonialCarousel = () => {
   const prev = () => goToPage(currentPage - 1);
   const next = () => goToPage(currentPage + 1);
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      goToPage(currentPage + 1);
-    }, 3000);
-    return () => clearInterval(timer);
-  }, [currentPage, itemsPerPage]);
+  // useEffect(() => {
+  //   const timer = setInterval(() => {
+  //     goToPage(currentPage + 1);
+  //   }, 3000);
+  //   return () => clearInterval(timer);
+  // }, [currentPage, itemsPerPage]);
 
   // ——————————————————————————————————————
   // Рендер
@@ -168,7 +184,7 @@ export const TestimonialCarousel = () => {
               <button
                 key={i}
                 onClick={() => goToPage(i)}
-                className={`w-3 h-3 rounded-full transition-colors ${i === currentPage ? 'bg-red-500' : 'bg-gray-300'
+                className={`w-3 h-3 rounded-full hover:brightness-75 cursor-pointer transition-all ${i === currentPage ? 'bg-red-500' : 'bg-gray-300'
                   }`}
                 aria-label={`Go to testimonial page ${i + 1}`}
               />
@@ -179,7 +195,7 @@ export const TestimonialCarousel = () => {
             <button
               onClick={prev}
               disabled={currentPage === 0}
-              className={`w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center shadow-sm transition-colors ${currentPage === 0
+              className={`w-10 h-10 rounded-full cursor-pointer bg-white border border-gray-300 flex items-center justify-center shadow-sm transition-colors ${currentPage === 0
                   ? 'opacity-50 cursor-not-allowed'
                   : 'hover:bg-gray-50'
                 }`}
@@ -199,7 +215,7 @@ export const TestimonialCarousel = () => {
             <button
               onClick={next}
               disabled={currentPage === totalPages - 1}
-              className={`w-10 h-10 rounded-full flex items-center justify-center shadow-sm transition-colors ${currentPage === totalPages - 1
+              className={`w-10 h-10 rounded-full cursor-pointer flex items-center justify-center shadow-sm transition-colors ${currentPage === totalPages - 1
                   ? 'bg-gray-200 text-gray-500 cursor-not-allowed'
                   : 'bg-red-500 text-white hover:bg-red-600'
                 }`}
